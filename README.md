@@ -1,1 +1,1 @@
-# oldvisuals-clip
+MP4 clips hosted for Buffer via jsDelivr.
